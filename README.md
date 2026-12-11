@@ -26,7 +26,7 @@ CSS, and java script.there is no backend ,real booking or data storage.
   - ran light house check in chrome devtools (performance 100, accessibility 96, Best practices 96, SEO 90)
 
   * decleration
-    i completed this assignment on my own. I watched some youtube videos on how code works .(just some knowledge on basic code functions). i didnot use ai to generate codes or any other form of cheating.
-i reviewed and tested my code myself. 
-  
+    i completed this assignment on my own. I watched some youtube videos on how code works .(just some knowledge on basic code functions).
+    chat gpt helped me with planning ,developing research questions, improving design annomations and auditing.
+
 
